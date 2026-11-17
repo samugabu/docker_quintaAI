@@ -14,7 +14,7 @@ services:
     depends_on:
       - database
     env_file:
-      - .env
+      - ../progetto-plates/.env
 
   database:
     image: mariadb:10.11
@@ -28,7 +28,7 @@ services:
     networks:
       - app_network
     env_file:
-      - .env
+      - ../progetto-plates/.env
 
 networks:
   app_network:

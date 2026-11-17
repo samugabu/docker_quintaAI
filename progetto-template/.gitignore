@@ -1,5 +1,5 @@
 # Ambiente - contiene credenziali, non va mai nel repository
-.env
+../progetto-plates/.env
 
 # Dipendenze PHP (si reinstallano con: docker exec <nome>_web composer install)
 www/vendor/

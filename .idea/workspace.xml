@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="4aec9b9c-a319-4fc8-ac55-1d537aed4ed6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
@@ -39,6 +42,65 @@
     &quot;accountId&quot;: &quot;7e92d674-114f-43a8-b450-552784eac641&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000007842322" />
+      <entry key="S2" value="1.0052920688632605" />
+      <entry key="S5" value="1.1257421336586972" />
+      <entry key="S10" value="1.4257296777118564" />
+      <entry key="S30" value="2.549733234432972" />
+      <entry key="S60" value="6.647308180508664" />
+      <entry key="M2" value="23.84459021792781" />
+      <entry key="M5" value="70.349375558582" />
+      <entry key="M10" value="109.91128135933967" />
+      <entry key="M15" value="131.8335976718754" />
+      <entry key="M30" value="163.95944956147426" />
+      <entry key="H1" value="186.54667844248604" />
+      <entry key="H2" value="200.25286274953433" />
+      <entry key="H4" value="207.84736731062623" />
+      <entry key="D1" value="214.6002379460931" />
+      <entry key="W1" value="215.79899961900642" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.985407817856512E-225" />
+      <entry key="S2" value="1.0045964310014732E-56" />
+      <entry key="S5" value="4.457187970528872E-23" />
+      <entry key="S10" value="8.492504936941881E-12" />
+      <entry key="S30" value="3.1823506026187616E-4" />
+      <entry key="S60" value="0.026913218249327152" />
+      <entry key="M2" value="0.26725190981733854" />
+      <entry key="M5" value="1.1270374584157263" />
+      <entry key="M10" value="1.9179760405939559" />
+      <entry key="M15" value="2.3572247880079544" />
+      <entry key="M30" value="2.9927406293292216" />
+      <entry key="H1" value="3.4330256002462525" />
+      <entry key="H2" value="3.6977968636730307" />
+      <entry key="H4" value="3.8437960201779897" />
+      <entry key="D1" value="3.9732179707904693" />
+      <entry key="W1" value="3.9961551384809377" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8705505632961241" />
+      <entry key="MS500" value="0.9726549481761312" />
+      <entry key="S2" value="0.9983498306189974" />
+      <entry key="S5" value="1.1226385988788812" />
+      <entry key="S10" value="1.4237252457211886" />
+      <entry key="S30" value="2.5487608400723345" />
+      <entry key="S60" value="6.672735058703259" />
+      <entry key="M2" value="24.10875863705526" />
+      <entry key="M5" value="71.47207035000848" />
+      <entry key="M10" value="111.82559220186593" />
+      <entry key="M15" value="134.18777548542707" />
+      <entry key="M30" value="166.95019315596642" />
+      <entry key="H1" value="189.97853011283232" />
+      <entry key="H2" value="203.95001801302246" />
+      <entry key="H4" value="211.69082719738404" />
+      <entry key="D1" value="218.5733976044502" />
+      <entry key="W1" value="219.79514636882277" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -59,28 +121,32 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/76637338/Documents/GitHub/docker_quintaAI/progetto-plates/www/public/img",
+    "last_opened_file_path": "C:/Users/gabur/Downloads/docker_quintaAI/pietre-inciampo",
     "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "preferences.fileTypes"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\gabur\Downloads\docker_quintaAI\pietre-inciampo" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public\img" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\templates" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\primo_progetto\www" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\gabur\Downloads\docker_quintaAI\progetto-plates" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\templates" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-template\www\public" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\primo_progetto\www\public" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\primo_progetto" />
     </key>
   </component>
   <component name="SharedIndexes">

@@ -11,7 +11,7 @@ Descrizione breve del progetto didattico.
 
 **1. Crea il file di configurazione**
 
-Copia `.env.example` in `.env` e compilalo con nome progetto, porte e
+Copia `.env.example` in `../progetto-plates/.env` e compilalo con nome progetto, porte e
 credenziali del database, usando l'editor che preferisci.
 
 - Windows: puoi usare Blocco Note, Notepad++ o Visual Studio Code
@@ -29,7 +29,7 @@ docker compose up -d
 docker exec <PROJECT_NAME>_web composer install
 ```
 
-Sostituisci `<PROJECT_NAME>` con il valore impostato nel `.env`.
+Sostituisci `<PROJECT_NAME>` con il valore impostato nel `../progetto-plates/.env`.
 
 **4. Accedi all'applicazione**
 
@@ -37,7 +37,7 @@ Sostituisci `<PROJECT_NAME>` con il valore impostato nel `.env`.
 - HTTPS:   https://localhost:PORTA_HTTPS
 - Adminer: http://localhost:PORTA_ADMINER
 
-Le porte sono quelle impostate nel `.env`.
+Le porte sono quelle impostate nel `../progetto-plates/.env`.
 
 ## Struttura
 
@@ -115,4 +115,4 @@ docker exec <PROJECT_NAME>_web composer update
   DocumentRoot, così configurazione, sorgenti, template e dipendenze restano fuori
   dalla radice pubblica.
 - Se hai più progetti attivi contemporaneamente, assicurati che ogni progetto
-  usi porte diverse nel file `.env`
+  usi porte diverse nel file `../progetto-plates/.env`
