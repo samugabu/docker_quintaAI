@@ -44,61 +44,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000007842322" />
-      <entry key="S2" value="1.0052920688632605" />
-      <entry key="S5" value="1.1257421336586972" />
-      <entry key="S10" value="1.4257296777118564" />
-      <entry key="S30" value="2.549733234432972" />
-      <entry key="S60" value="6.647308180508664" />
-      <entry key="M2" value="23.84459021792781" />
-      <entry key="M5" value="70.349375558582" />
-      <entry key="M10" value="109.91128135933967" />
-      <entry key="M15" value="131.8335976718754" />
-      <entry key="M30" value="163.95944956147426" />
-      <entry key="H1" value="186.54667844248604" />
-      <entry key="H2" value="200.25286274953433" />
-      <entry key="H4" value="207.84736731062623" />
-      <entry key="D1" value="214.6002379460931" />
-      <entry key="W1" value="215.79899961900642" />
+      <entry key="MS100" value="1.7481078197025335" />
+      <entry key="MS500" value="2.72597039287145" />
+      <entry key="S2" value="10.247772547849534" />
+      <entry key="S5" value="16.72364337129165" />
+      <entry key="S10" value="20.179240180591705" />
+      <entry key="S30" value="26.015231392049934" />
+      <entry key="S60" value="33.85419575999618" />
+      <entry key="M2" value="49.31089997302554" />
+      <entry key="M5" value="96.08988571479232" />
+      <entry key="M10" value="149.8622402279625" />
+      <entry key="M15" value="182.53126721192766" />
+      <entry key="M30" value="231.6929379657666" />
+      <entry key="H1" value="266.75491185651396" />
+      <entry key="H2" value="288.200352752166" />
+      <entry key="H4" value="300.13887382031385" />
+      <entry key="D1" value="310.78844696354804" />
+      <entry key="W1" value="312.68234318427864" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="9.985407817856512E-225" />
-      <entry key="S2" value="1.0045964310014732E-56" />
-      <entry key="S5" value="4.457187970528872E-23" />
-      <entry key="S10" value="8.492504936941881E-12" />
-      <entry key="S30" value="3.1823506026187616E-4" />
-      <entry key="S60" value="0.026913218249327152" />
-      <entry key="M2" value="0.26725190981733854" />
-      <entry key="M5" value="1.1270374584157263" />
-      <entry key="M10" value="1.9179760405939559" />
-      <entry key="M15" value="2.3572247880079544" />
-      <entry key="M30" value="2.9927406293292216" />
-      <entry key="H1" value="3.4330256002462525" />
-      <entry key="H2" value="3.6977968636730307" />
-      <entry key="H4" value="3.8437960201779897" />
-      <entry key="D1" value="3.9732179707904693" />
-      <entry key="W1" value="3.9961551384809377" />
+      <entry key="MS500" value="1.4225078559790477E-133" />
+      <entry key="S2" value="6.141347448038536E-34" />
+      <entry key="S5" value="5.1916507285672754E-14" />
+      <entry key="S10" value="2.2785194158855144E-7" />
+      <entry key="S30" value="0.006107830209563165" />
+      <entry key="S60" value="0.07844695370554666" />
+      <entry key="M2" value="0.3075180382344275" />
+      <entry key="M5" value="1.0574700120974687" />
+      <entry key="M10" value="1.9961346080951565" />
+      <entry key="M15" value="2.5882696929171427" />
+      <entry key="M30" value="3.493146040986758" />
+      <entry key="H1" value="4.142587007249428" />
+      <entry key="H2" value="4.540239887311217" />
+      <entry key="H4" value="4.761598802575508" />
+      <entry key="D1" value="4.959011722340235" />
+      <entry key="W1" value="4.994112823170283" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8705505632961241" />
-      <entry key="MS500" value="0.9726549481761312" />
-      <entry key="S2" value="0.9983498306189974" />
-      <entry key="S5" value="1.1226385988788812" />
-      <entry key="S10" value="1.4237252457211886" />
-      <entry key="S30" value="2.5487608400723345" />
-      <entry key="S60" value="6.672735058703259" />
-      <entry key="M2" value="24.10875863705526" />
-      <entry key="M5" value="71.47207035000848" />
-      <entry key="M10" value="111.82559220186593" />
-      <entry key="M15" value="134.18777548542707" />
-      <entry key="M30" value="166.95019315596642" />
-      <entry key="H1" value="189.97853011283232" />
-      <entry key="H2" value="203.95001801302246" />
-      <entry key="H4" value="211.69082719738404" />
-      <entry key="D1" value="218.5733976044502" />
-      <entry key="W1" value="219.79514636882277" />
+      <entry key="MS100" value="1.6885568889742677" />
+      <entry key="MS500" value="2.7063257479984397" />
+      <entry key="S2" value="10.226711456992419" />
+      <entry key="S5" value="16.70942073315501" />
+      <entry key="S10" value="20.170388752919308" />
+      <entry key="S30" value="26.014488124783306" />
+      <entry key="S60" value="33.923936117798526" />
+      <entry key="M2" value="49.60860395159888" />
+      <entry key="M5" value="97.13854165911033" />
+      <entry key="M10" value="151.85157640823437" />
+      <entry key="M15" value="185.11405083946823" />
+      <entry key="M30" value="235.18260932301223" />
+      <entry key="H1" value="270.89549352904965" />
+      <entry key="H2" value="292.7395065552251" />
+      <entry key="H4" value="304.89990613489357" />
+      <entry key="D1" value="315.74736076366037" />
+      <entry key="W1" value="317.6764419291496" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -121,7 +121,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/gabur/Downloads/docker_quintaAI/pietre-inciampo",
+    "last_opened_file_path": "C:/Users/gabur/OneDrive/Documenti/docker_quintaAI/progetto-plates",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
@@ -135,25 +135,25 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\gabur\OneDrive\Documenti\docker_quintaAI\progetto-plates" />
+      <recent name="C:\Users\gabur\OneDrive\Documenti\docker_quintaAI\primo_progetto" />
       <recent name="C:\Users\gabur\Downloads\docker_quintaAI\pietre-inciampo" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public\img" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\templates" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\gabur\OneDrive\Documenti\docker_quintaAI\pietre-inciampo\www\public" />
+      <recent name="C:\Users\gabur\OneDrive\Documenti\docker_quintaAI\pietre-inciampo\www\public\css" />
+      <recent name="C:\Users\gabur\OneDrive\Documenti\docker_quintaAI\pietre-inciampo\www\templates" />
       <recent name="C:\Users\gabur\Downloads\docker_quintaAI\progetto-plates" />
       <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\templates" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-plates\www\public" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\progetto-template\www\public" />
-      <recent name="C:\Users\76637338\Documents\GitHub\docker_quintaAI\primo_progetto\www\public" />
     </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PS-262.10315.130" />
-        <option value="bundled-php-predefined-a98d8de5180a-9522f28f0b20-com.jetbrains.php.sharedIndexes-PS-262.10315.130" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PS-263.7307.215" />
+        <option value="bundled-php-predefined-a98d8de5180a-ec844a175cc0-com.jetbrains.php.sharedIndexes-PS-263.7307.215" />
       </set>
     </attachedChunks>
   </component>
@@ -186,6 +186,9 @@
       <workItem from="1794046287579" duration="2332000" />
       <workItem from="1794302151912" duration="306000" />
       <workItem from="1794302491598" duration="4337000" />
+      <workItem from="1795255643091" duration="2542000" />
+      <workItem from="1795512103217" duration="987000" />
+      <workItem from="1795513501131" duration="65000" />
     </task>
     <servers />
   </component>
