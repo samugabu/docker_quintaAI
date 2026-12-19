@@ -10,6 +10,8 @@ $deportati = [
         'causa' => 'TBC contratta in prigionia',
         'trasporto' => 'Convoglio 002',
         'categoria' => 'Militare',
+        'lat' => 45.5416,
+        'lng' => 10.2118,
         'profilo' => 'Di Alessandro Giovanni e Maria Tedeschi. Celibe, quarto di sette fratelli, possedeva la licenza elementare. Fu chiamato alle armi nel 1939 e incorporato nella 30ª sezione Sanità della Divisione di fanteria Lupi di Toscana.',
         'storia' => 'Nel settembre 1940 fu inviato in Albania, poi in Grecia nell’aprile 1941 e rientrò in Italia in ottobre. Nel novembre 1942 fu inviato nella Francia meridionale. Arrestato per un reato comune, fu condannato dal Tribunale militare di guerra della IV Armata e trasferito tra diversi carceri militari, tra cui Torino, Gaeta e la Fortezza di Peschiera del Garda. Il 20 settembre 1943 fu deportato a Dachau con il trasporto n. 2. Il 28 novembre fu trasferito nel sottocampo di München-Allach. Nel febbraio 1945 tornò al campo principale. Morì dopo la liberazione, nell’ospedale americano di Dachau.',
         'numero' => '54421',
@@ -27,6 +29,8 @@ $deportati = [
         'causa' => 'Non accertata; forse ucciso durante una marcia della morte',
         'trasporto' => 'Convoglio 118',
         'categoria' => 'Deportato politico',
+        'lat' => 45.5380,
+        'lng' => 10.2200,
         'profilo' => 'Di Giacomo e Maria Teresina Viglioli. Autista, prestò servizio nella Marina Militare dal 1933 al 1936. Dopo l’8 settembre 1943 avrebbe aiutato ad accompagnare in Svizzera ex militari alleati fuggiti dai campi di prigionia.',
         'storia' => 'Trasferitosi a Milano, fu arrestato e rinchiuso nel carcere di San Vittore, dove si trovava anche la fidanzata Angela. Il 18 gennaio 1945 fu trasferito nel campo di Bolzano-Gries e deportato a Flossenbürg il 23 gennaio, con il numero 43652. Il convoglio n. 118 era partito da Bolzano il 19 gennaio. Fu classificato come Schutzhäftling e Politisch; il mestiere dichiarato era meccanico. Il 21 febbraio 1945 fu trasferito nel sottocampo di Zwickau.',
         'numero' => '43652',
@@ -75,9 +79,24 @@ function galleria($d) {
 }
 
 $template = file_get_contents(__DIR__ . '/../templates/index.tpl');
+
+$punti = [];
+foreach ($deportati as $d) {
+    if (isset($d['lat'], $d['lng'])) {
+        $punti[] = [
+            'slug' => $d['slug'],
+            'nome' => $d['nome'],
+            'nascita' => $d['nascita'],
+            'morte' => $d['morte'],
+            'lat' => (float)$d['lat'],
+            'lng' => (float)$d['lng']
+        ];
+    }
+}
+
 $cards = '';
 foreach ($deportati as $d) {
-    $cards .= '<article class="record">
+    $cards .= '<article class="record" id="'.info($d['slug']).'">
       <div class="record-head">
           <div>
               <span class="eyebrow">Scheda biografica</span>
@@ -116,5 +135,6 @@ foreach ($deportati as $d) {
       </div>
     </article>';
 }
+$template = str_replace('{{punti}}', info(json_encode($punti, JSON_UNESCAPED_UNICODE)), $template);
 $template = str_replace('{{records}}', $cards, $template);
 echo $template;
