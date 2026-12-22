@@ -10,7 +10,6 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="brand-icon">A</span>
       <span>ARCHIVIO <em>DEPORTAZIONE</em></span>
     </div>
     <span class="top-label">Memoria · 1943–1945</span>
@@ -23,7 +22,6 @@
         <span>02</span> schede biografiche
       </div>
     </section>
-    <br>
     <section class="mappa-sezione">
       <span class="eyebrow">Pietre d’inciampo</span>
       <h2>Dove vivevano</h2>
